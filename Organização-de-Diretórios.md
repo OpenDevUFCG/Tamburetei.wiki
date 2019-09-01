@@ -11,3 +11,18 @@ Arquivo | Finalidade
 **visaoGeralEDicas.md** | Esse arquivo contém três seções: *Ementa*, uma lista dos tópicos formalmente abordados na disciplina, *Visão Geral*, uma breve descrição da disciplina e de sua importância para a carreira do cientista da computação, e *Dicas*, uma lista de dicas úteis para aqueles que irão começar a cursar a disciplina.
 
 Para facilitar a criação dessa estrutura, você pode utilizar um *script* que disponibilizamos. Para usá-lo, basta ter Python instalado em sua máquina. Dito isso, navegue até a pasta [scripts](scripts/) em seu terminal:
+
+```sh
+cd scripts
+```
+Dê permissão ao arquivo:
+```
+chmod +x create_folder_structure
+```
+E em seguida, execute o comando:
+
+```sh
+./create_folder_structure
+```
+
+Agora basta informar o nome da disciplina e a nova pasta será criada!
