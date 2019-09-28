@@ -17,4 +17,4 @@ No entanto, por exceção das provas (que se tornam documentos públicos), esses
 
 Visando manter o repositório leve e respeitar as limitações da hospedagem gratuita no GitHub, a equipe do Tamburetei fará o possível para manter apenas **markdowns** *(.md)* e **arquivos de código** *(.py, .java, etc)* em nosso repositório. Por isso, arquivos muito grandes ou com outras extensões serão movidos para nosso Google Drive e referenciados aqui através de links.
 
-`Essa restrição não afeta as contribuições, apenas informa que arquivos aqui hospedados poderão ser transferidos posteriormente.`
+Essa restrição não afeta as contribuições, apenas informa que os arquivos aqui hospedados poderão ser transferidos posteriormente. Assim, nenhuma *Pull Request* será negada em virtude dos tipos de arquivos que contém, mas eles podem ser convertidos ou hospedados externamente no futuro.
