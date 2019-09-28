@@ -1,14 +1,17 @@
-As issues são um espaço aberto para requisitar criação, mudança ou conserto de material. Também pode ser usada como um espaço de discussão sobre as cadeiras ~tamburetes~ de Ciência da Computação da UFCG. Tenha em mente que o tema sempre deve estar relacionado ao curso.
+As issues são um espaço aberto para requisitar criação, mudança ou conserto de material. Também podem ser usadas como um espaço de discussão sobre as disciplinas ~tamburetes~ de Ciência da Computação da Universidade Federal de Campina Grande. Tenha em mente que o tema sempre deve estar relacionado ao curso.
 
-Atualmente, temos a seguintes tags para issues:
+Atualmente, usamos a seguintes *labels* para *issues*:
 
-- **Bug** - Alerta sobre algum bug relacionado às implementações de código.
-- **Congelado** - A issue está temporariamente inativa, será retomada futuramente.
-- **Discussão** - Indica que a issue foi aberta com a finalidade de se discutir um assunto. Qualquer um pode participar.
-- **Duplicado** - Alerta de que a issue atual é idêntica (ou muito semelhante) a uma já existente.
-- **Em andamento** - Indica que as atividades requisitadas pela issue já estão sendo executadas.
-- **Feature** - Indica que a issue está relacionada a uma nova funcionalidade ou nova requisição de material.
-- **Good First Issue** - Indica que a issue é de dificuldade relativamente simples, um bom começo para novos contribuintes.
-- **Inválido** - Alerta sobre algo que parece inválido.
-- **Precisa de ajuda** - Indica que se precisa de ajuda para resolver o tópico da issue.
-- **Descontinuado** - Indica que o tópico da issue foi descontinuado e não será retomado.
+
+| *Label* | Descrição |
+| :--: | :--: |
+| :bug: bug | Alerta sobre algum *bug* relacionado às implementações de código. |
+| :penguin: congelado | A *issue* está temporariamente inativa, mas será retomada futuramente. |
+| :skull: descontinuado | A *issue* está inativa e não será retomada. |
+| :speech_balloon: discussão | A *issue* tem a finalidade de discutir algum assunto com a comunidade. |
+| :guardsman::guardsman: duplicado | A *issue* é idêntica (ou muito semelhante) a uma já existente. |
+| :construction_worker: em andamento | As atividades requisitadas pela *issue* já estão sendo executadas. |
+| :checkered_flag: good first issue | A *issue* é relativamente simples. É um bom começo para novos contribuintes. |
+| :gear: feature | A *issue* está relacionada a uma nova funcionalidade ou nova requisição de material. |
+| :warning: inválido | Algo na *issue* não parece válido para o nosso repositório. |
+| :sos: precisa de ajuda | Alguém está precisando de ajuda para resolver a *issue*. |
