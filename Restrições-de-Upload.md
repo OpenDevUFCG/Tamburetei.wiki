@@ -2,9 +2,9 @@
 
 ## O que posso referenciar (linkar)?
 
-Qualquer material útil que esteja **publicamente** disponível na internet pode ser referenciado. Se os materiais de uma disciplina são mantidos disponíveis em um site, referencie-o no `linksUteis.md`.
-O link de arquivo no Google Drive não é publicamente disponível, tá? (:  
-**OBS:** O link deve ser servido pelo protocolo `https`, devido a restrições de segurança
+Qualquer material útil que esteja **publicamente** disponível na internet pode ser referenciado. Se os materiais de uma disciplina são mantidos disponíveis em um site, referencie-o no `linksUteis.md`. Além disso, devido às restrições de segurança, o link deve ser servido pelo protocolo `https`.
+
+Ah! O link de arquivo no Google Drive não é publicamente disponível, tá? (:  
 
 ## O que posso upar?
 
